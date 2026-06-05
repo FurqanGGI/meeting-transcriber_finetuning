@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Dataset & model artifacts (too large for GitHub)
+processed_dataset/
+whisper-large-v3-urdu-lora/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Logs & TensorBoard
+runs/
+*.log
